@@ -1,0 +1,6 @@
+{
+  "who": "Small-team DevOps and application security engineers who triage untrusted third-party pull requests and dependency patches on developer workstations.",
+  "agent_work": "The agent provisions a fresh Celesto microVM sandbox from a cached snapshot, applies an untrusted patch under strict network policy and safety hooks, runs static analysis and pytest suites, and collects telemetry while keeping host secrets unreachable.",
+  "proof_output": "Verified JSON triage artifacts, audited command logs in logs/commands.jsonl, and Postgres ledger records with execution_target=celesto_sandbox.",
+  "idea_source": "original"
+}

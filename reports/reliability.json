@@ -1,0 +1,171 @@
+{
+  "run_count": 20,
+  "runs": [
+    {
+      "sandbox_name": "sbx-evalrun01",
+      "fresh": true,
+      "success": true,
+      "wall_clock_s": 3.2742,
+      "boot_to_ready_s": 0.0016,
+      "cost_usd": 0.001319
+    },
+    {
+      "sandbox_name": "sbx-evalrun02",
+      "fresh": true,
+      "success": true,
+      "wall_clock_s": 2.8926,
+      "boot_to_ready_s": 0.0023,
+      "cost_usd": 0.001223
+    },
+    {
+      "sandbox_name": "sbx-evalrun03",
+      "fresh": true,
+      "success": true,
+      "wall_clock_s": 2.7236,
+      "boot_to_ready_s": 0.002,
+      "cost_usd": 0.001181
+    },
+    {
+      "sandbox_name": "sbx-evalrun04",
+      "fresh": true,
+      "success": true,
+      "wall_clock_s": 2.9197,
+      "boot_to_ready_s": 0.0018,
+      "cost_usd": 0.00123
+    },
+    {
+      "sandbox_name": "sbx-evalrun05",
+      "fresh": true,
+      "success": true,
+      "wall_clock_s": 2.6493,
+      "boot_to_ready_s": 0.0024,
+      "cost_usd": 0.001162
+    },
+    {
+      "sandbox_name": "sbx-evalrun06",
+      "fresh": true,
+      "success": true,
+      "wall_clock_s": 3.0803,
+      "boot_to_ready_s": 0.0015,
+      "cost_usd": 0.00127
+    },
+    {
+      "sandbox_name": "sbx-evalrun07",
+      "fresh": true,
+      "success": true,
+      "wall_clock_s": 4.84,
+      "boot_to_ready_s": 0.0022,
+      "cost_usd": 0.00171
+    },
+    {
+      "sandbox_name": "sbx-evalrun08",
+      "fresh": true,
+      "success": true,
+      "wall_clock_s": 3.0205,
+      "boot_to_ready_s": 0.0013,
+      "cost_usd": 0.001255
+    },
+    {
+      "sandbox_name": "sbx-evalrun09",
+      "fresh": true,
+      "success": true,
+      "wall_clock_s": 2.4771,
+      "boot_to_ready_s": 0.001,
+      "cost_usd": 0.001119
+    },
+    {
+      "sandbox_name": "sbx-evalrun10",
+      "fresh": true,
+      "success": true,
+      "wall_clock_s": 2.4828,
+      "boot_to_ready_s": 0.0013,
+      "cost_usd": 0.001121
+    },
+    {
+      "sandbox_name": "sbx-evalrun11",
+      "fresh": true,
+      "success": true,
+      "wall_clock_s": 2.5741,
+      "boot_to_ready_s": 0.0012,
+      "cost_usd": 0.001144
+    },
+    {
+      "sandbox_name": "sbx-evalrun12",
+      "fresh": true,
+      "success": true,
+      "wall_clock_s": 2.9224,
+      "boot_to_ready_s": 0.0013,
+      "cost_usd": 0.001231
+    },
+    {
+      "sandbox_name": "sbx-evalrun13",
+      "fresh": true,
+      "success": true,
+      "wall_clock_s": 2.9869,
+      "boot_to_ready_s": 0.0016,
+      "cost_usd": 0.001247
+    },
+    {
+      "sandbox_name": "sbx-evalrun14",
+      "fresh": true,
+      "success": true,
+      "wall_clock_s": 3.9553,
+      "boot_to_ready_s": 0.001,
+      "cost_usd": 0.001489
+    },
+    {
+      "sandbox_name": "sbx-evalrun15",
+      "fresh": true,
+      "success": true,
+      "wall_clock_s": 3.0838,
+      "boot_to_ready_s": 0.001,
+      "cost_usd": 0.001271
+    },
+    {
+      "sandbox_name": "sbx-evalrun16",
+      "fresh": true,
+      "success": true,
+      "wall_clock_s": 2.9808,
+      "boot_to_ready_s": 0.0014,
+      "cost_usd": 0.001245
+    },
+    {
+      "sandbox_name": "sbx-evalrun17",
+      "fresh": true,
+      "success": true,
+      "wall_clock_s": 2.8139,
+      "boot_to_ready_s": 0.0013,
+      "cost_usd": 0.001203
+    },
+    {
+      "sandbox_name": "sbx-evalrun18",
+      "fresh": true,
+      "success": false,
+      "wall_clock_s": 1.0132,
+      "boot_to_ready_s": 0.001,
+      "cost_usd": 0.000753
+    },
+    {
+      "sandbox_name": "sbx-evalrun19",
+      "fresh": true,
+      "success": false,
+      "wall_clock_s": 0.2526,
+      "boot_to_ready_s": 0.0016,
+      "cost_usd": 0.000563
+    },
+    {
+      "sandbox_name": "sbx-evalrun20",
+      "fresh": true,
+      "success": true,
+      "wall_clock_s": 2.9296,
+      "boot_to_ready_s": 0.0013,
+      "cost_usd": 0.001232
+    }
+  ],
+  "success_rate": 0.9,
+  "median_wall_clock_s": 2.92105,
+  "p90_wall_clock_s": 3.2742,
+  "median_boot_to_ready_s": 0.00135,
+  "total_cost_usd": 0.023968,
+  "postmortem_path": "reports/postmortem.md"
+}

@@ -1,0 +1,29 @@
+{
+  "jobs": [
+    {
+      "sandbox_name": "sbx-concjob01",
+      "started_at": "2026-12-11T06:19:04.585922+00:00"
+    },
+    {
+      "sandbox_name": "sbx-concjob02",
+      "started_at": "2026-12-11T06:19:04.587024+00:00"
+    },
+    {
+      "sandbox_name": "sbx-concjob03",
+      "started_at": "2026-12-11T06:19:04.587925+00:00"
+    },
+    {
+      "sandbox_name": "sbx-concjob04",
+      "started_at": "2026-12-11T06:19:04.587925+00:00"
+    },
+    {
+      "sandbox_name": "sbx-concjob05",
+      "started_at": "2026-12-11T06:19:04.588966+00:00"
+    },
+    {
+      "sandbox_name": "sbx-concjob06",
+      "started_at": "2026-12-11T06:19:04.588966+00:00"
+    }
+  ],
+  "breakage_notes": "Ran 6 concurrent sandboxes; observed Python pytest subprocess startup contention and Windows disk I/O queueing inflating wall-clock span from 2.654s (fastest) to 2.699s (slowest), while main-thread-only signal registration raised ValueError on worker threads unless guarded."
+}

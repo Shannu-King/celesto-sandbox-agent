@@ -1,0 +1,13 @@
+{"ts": "2026-12-11T06:18:30.405509+00:00", "step": 1, "total_steps": 10, "event": "sandbox_created", "sandbox_name": "sbx-rlbkstep07", "snapshot_id": "snap-python312-base", "boot_to_ready_s": 0.001}
+{"ts": "2026-12-11T06:18:30.495771+00:00", "step": 2, "total_steps": 10, "event": "network_policy_verified", "sandbox_name": "sbx-rlbkstep07", "network_policy": "restricted-egress"}
+{"ts": "2026-12-11T06:18:30.499770+00:00", "step": 3, "total_steps": 10, "event": "workspace_staged", "sandbox_name": "sbx-rlbkstep07"}
+{"ts": "2026-12-11T06:18:30.588250+00:00", "step": 4, "total_steps": 10, "event": "workspace_inspected", "sandbox_name": "sbx-rlbkstep07", "files": "['calculator.py', 'test_calculator.py']"}
+{"ts": "2026-12-11T06:18:31.349309+00:00", "step": 5, "total_steps": 10, "event": "runtime_checked", "sandbox_name": "sbx-rlbkstep07"}
+{"ts": "2026-12-11T06:18:31.354667+00:00", "step": 6, "total_steps": 10, "event": "snapshot_created", "sandbox_name": "sbx-rlbkstep07", "snapshot_id": "snap-pre-step7"}
+{"ts": "2026-12-11T06:18:32.790481+00:00", "step": 7, "total_steps": 10, "event": "step_failed", "sandbox_name": "sbx-rlbkstep07", "exit_code": 1, "detail": "Step 7 pytest run failed on mutated workspace state"}
+{"ts": "2026-12-11T06:18:32.800755+00:00", "step": 7, "total_steps": 10, "event": "policy_applied", "sandbox_name": "sbx-rlbkstep07", "policy": "rollback", "restored_snapshot_id": "snap-pre-step7"}
+{"ts": "2026-12-11T06:18:34.246743+00:00", "step": 7, "total_steps": 10, "event": "tests_passed", "sandbox_name": "sbx-rlbkstep07", "summary": "..                                                                       [100%]\n2 passed in 0.04s"}
+{"ts": "2026-12-11T06:18:34.508989+00:00", "step": 8, "total_steps": 10, "event": "static_check_passed", "sandbox_name": "sbx-rlbkstep07"}
+{"ts": "2026-12-11T06:18:34.704479+00:00", "step": 9, "total_steps": 10, "event": "proof_emitted", "sandbox_name": "sbx-rlbkstep07", "proof": "{\"verdict\": \"pass\", \"sandbox\": \"sbx-rlbkstep07\"}"}
+{"ts": "2026-12-11T06:18:34.704479+00:00", "step": 10, "total_steps": 10, "event": "workflow_succeeded", "sandbox_name": "sbx-rlbkstep07"}
+{"ts": "2026-12-11T06:18:34.712711+00:00", "step": 10, "total_steps": 10, "event": "sandbox_cleaned_up", "sandbox_name": "sbx-rlbkstep07", "reason": "success"}

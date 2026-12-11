@@ -1,0 +1,7 @@
+{
+  "failed_step": 7,
+  "total_steps": 10,
+  "policy": "rollback",
+  "rationale": "At step 7 of 10, the agent executes untrusted PR tests and dependency scripts inside the Celesto sandbox, which is the first step capable of mutating the guest workspace or leaving partial artifacts. Rolling back to the pre-step-7 Celesto snapshot (snap-pre-step7) preserves steps 1 through 6 (VM provisioning, network policy verification, workspace staging, and runtime validation) while cleanly discarding corrupted step-7 state in sub-second time before retrying.",
+  "trace_path": "reports/failure_trace.jsonl"
+}

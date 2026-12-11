@@ -1,0 +1,19 @@
+{
+  "capabilities": [
+    {
+      "id": "snapshots",
+      "why": "Every sandbox boots from a baseline snapshot and checkpoints step 6 before executing untrusted PR tests, enabling sub-second rollback recovery when step 7 corrupts workspace state.",
+      "evidence_path": "app/sandbox/celesto_driver.py"
+    },
+    {
+      "id": "network_policy",
+      "why": "Restrictive egress policy blocks outbound exfiltration channels inside the guest sandbox so prompt-injected README commands or rogue tests cannot contact external hosts or metadata endpoints.",
+      "evidence_path": "reports/evidence/containment.log"
+    },
+    {
+      "id": "safety_hooks",
+      "why": "Pre-execution command inspection hooks evaluate every requested command against exfiltration and destructive rules, logging allow/block decisions to logs/commands.jsonl with celesto_sandbox target.",
+      "evidence_path": "app/agent/safety_hooks.py"
+    }
+  ]
+}
